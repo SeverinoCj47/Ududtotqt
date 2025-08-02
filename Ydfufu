@@ -1,0 +1,17 @@
+warp://auto
+?ifp=1-3,5-10,10-20,40-80
+&ifps=40-100
+&ifpd=4-8,10-20,30-50,300-500
+&ifpm=m4
+&dns=1.1.1.1,8.8.8.8,9.9.9.9,1.0.0.1
+&keepalive=30
+&mtu=1350
+&obfs=ws
+&tls-host=clients.cloudflare.com
+&fallback=443,tcp
+&prefer-ipv4=true
+&dualstack=false
+&timeout=10s
+&jitter=5-150ms
+&priority=low-latency,balanced,bulk
+#Unified_AllFeatures
